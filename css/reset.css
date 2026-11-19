@@ -1,0 +1,76 @@
+/* http://meyerweb.com/eric/tools/css/reset/ */
+/* v1.0 | 20080212 */
+
+
+/* Mass Reset
+############################################################*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, 
+p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, 
+dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, 
+sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, 
+label, legend, table, caption, tbody, tfoot, thead, tr, th, td
+{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent;}
+	
+
+/* Redefine HTML Tags
+############################################################*/
+body{line-height:1.3em;font-family:Arial, Helvetica, sans-serif;}
+
+blockquote, q{quotes:none;}
+blockquote:before, blockquote:after, q:before, q:after{content:'';content:none;}
+
+/* remember to define focus styles! */
+:focus{outline:0;}
+
+/* remember to highlight inserts somehow! */
+ins{text-decoration:none;}
+del{text-decoration:line-through;}
+
+/* tables still need 'cellspacing="0"' in the markup */
+table{border-collapse:collapse;border-spacing:0;}
+td{padding:3px;}
+
+div, ul, li{position:relative;}
+
+div{margin:0;padding:0;}
+
+h1,h2,h3,h4,h5,h6,p,ul,ol{margin:0 0 1.2em;font-weight:normal;}
+h1,h2{font-family:'AllerBold', Arial, Helvetica, sans-serif;}
+h3,h4,h5,h6{font-family:'AllerRegular', Arial, Helvetica, sans-serif;}
+h1{margin:0px;padding:0 0 20px 0;color:#0f6cb6;font-size:26px;line-height:30px;}
+h2{margin:20px 0 0px;padding:0 0 15px 0;color:#0f6cb6;font-size:20px;}
+h3{margin:0;padding:10px 0;color:#494949;font-size:22px;line-height:28px;text-align:center;border-bottom:1px solid #ccc;background:#eee;}
+h4{margin:0px;padding:0;line-height:28px;font-size:20px;color:#80b72d;}
+h5{font-size:.7em;}
+h6{font-size:.4em;}
+
+ul, ol{margin-left:40px;}
+ul li{padding:5px 0 5px 15px;line-height:1.5em;list-style:none;background:url(../images/bg_bulleted_li.png) 0 12px no-repeat;}
+
+ol li{}
+
+a{color:#3399FF;}
+a:hover{color:#993333;}
+a:visited{color:#996633;}
+
+.clear{clear:both;}
+.float_left{float:left;}
+.float_right{float:right;margin:0 0 25px 35px;}
+img.float_right{border:5px solid #E9E9E9;}
+img.png{background:#265082;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
